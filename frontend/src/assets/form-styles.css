@@ -1,0 +1,108 @@
+.form-panel {
+  flex: 1;
+  background-color: #f8f9fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.form-wrapper {
+  width: 100%;
+  max-width: 420px;
+  animation: slideIn 0.8s ease-out;
+}
+
+.form-wrapper h2 {
+  color: #333;
+  font-weight: 700;
+  margin-bottom: 35px;
+  font-size: 2rem;
+}
+
+.input-group {
+  position: relative;
+  margin-bottom: 1.8rem;
+}
+
+.input-group .icon {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+  color: #adb5bd;
+  pointer-events: none; /* Para que no interfiera con el clic en el input */
+  transition: color 0.3s ease;
+}
+
+.form-control {
+  height: 50px;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding-left: 50px; 
+  font-size: 1rem;
+}
+
+.input-group label {
+  position: absolute;
+  top: 50%;
+  left: 50px;
+  transform: translateY(-50%);
+  color: #6c757d;
+  background-color: transparent;
+  padding: 0 5px;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.form-control:focus + label,
+.form-control:valid + label,
+.form-control:not(:placeholder-shown) + label {
+  top: 0;
+  font-size: 0.8rem;
+  color: #064d94;
+  background-color: #f8f9fa;
+}
+
+.form-control:focus {
+  border-color: #064d94;
+  box-shadow: 0 0 0 3px rgba(6, 77, 148, 0.15);
+  outline: none;
+}
+
+.form-control:focus ~ .icon {
+  color: #064d94;
+}
+
+.btn-primary {
+  background-color: #064d94;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-top: 1rem !important;
+}
+
+.btn-primary:hover {
+  background-color: #043a75;
+  transform: translateY(-2px);
+}
+
+.text-muted a {
+  color: #064d94;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.text-muted a:hover {
+  color: #043a75;
+  text-decoration: underline;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
